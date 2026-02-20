@@ -1,0 +1,27 @@
+body{
+    background-color: aqua;
+
+    h1{color:darkred;
+        text-decoration: underline;
+
+}
+    }
+
+    
+.titulo{
+    letter-spacing: 20px;
+    font-family: impact;
+    font-size: 32px;
+     }
+     .foto img{
+        width:300px;
+        border-radius:20px;
+        box-shadow:5px 5px 10px;
+        transform: rotate(-5deg);
+
+
+        
+
+     }
+
+
